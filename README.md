@@ -1,5 +1,29 @@
 # Forward Deployed Engineer Interview Prep — Free Starter Kit
 
+## Preparing for Google FDE Interviews in 2027?
+
+Are you preparing for a Forward Deployed Engineer or GenAI Forward Deployed Engineer interview?
+
+Get a complimentary Google FDE interview practice challenge and assess your readiness before investing in a complete preparation system.
+
+The complete preparation system covers:
+
+- Enterprise GenAI system design
+- Customer discovery and problem decomposition
+- Coding and role-related knowledge
+- Production debugging and incident management
+- Mock interviews and evaluation frameworks
+- Structured interview preparation plans
+
+**Explore the complete Google FDE Interview Preparation System:**
+
+https://tobiweissmann.gumroad.com/l/gjfkao
+
+Subscribe voluntarily to receive future practice challenges and interview preparation updates.
+
+*Independent interview preparation material. Not affiliated with Google.*
+
+
 A practical starter kit for software engineers, backend developers, AI engineers, and technical consultants preparing for **Forward Deployed Engineer**, **Forward Deployed AI Engineer**, **Solutions Engineer**, or **customer-facing engineering** roles.
 
 Most engineers prepare for Forward Deployed Engineer interviews like normal software engineering interviews.
